@@ -1,0 +1,66 @@
+body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 2em;
+      background: url(fondo.png), #2196f3;
+    background: url(fondo.png),
+      -webkit-gradient(linear, right top, left top, from(#2196f3), to(#009688));
+    background: url(fondo.png),
+      linear-gradient(to left, #2196f3, #009688);
+    }
+
+    h1 {
+    text-align: center;
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px -5px rgba(0, 0, 0, 0.3);
+    }
+
+    #contenedor {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      
+    }
+
+    #contenedor input[type="text"] {
+      width: 300px;
+      padding: 8px;
+    }
+
+    .tareas {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .tarea {
+      display: flex;
+      justify-content: space-between;
+      background: white;
+      padding: 10px;
+      border: 1px solid #ccc;
+      margin-bottom: 5px;
+      align-items: center;
+    }
+
+    .completado {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .tarea button {
+      margin-left: 5px;
+    }
+
+    #conteo {
+      text-align: center;
+      margin-top: 20px;
+      max-width: 150px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px -5px rgba(0, 0, 0, 0.3);
+    }

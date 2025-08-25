@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tareas</title>
+<link href="Ejercicio1.css" rel="stylesheet"/>
+
+</head>
+<body>
+  <h1>Lista de Tareas</h1>
+
+  <div id="contenedor">
+    <input type="text" id="agregarTarea" placeholder="Agregar tarea" />
+    <button onclick="addTask()">Agregar</button>
+  </div>
+
+  <div class="tareas" id="listaTareas"></div>
+
+  <div id="conteo">
+    <p>Completadas: <span id="completada">0</span></p>
+    <p>Incompletas: <span id="incompleta">0</span></p>
+  </div>
+
+  <script src="Ejercicio1.js"></script>
+</body>
+</html>
